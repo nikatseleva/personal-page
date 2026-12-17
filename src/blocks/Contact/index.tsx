@@ -30,7 +30,7 @@ const Contact = () => {
         <Section id="contact" eyebrow="04. contact" title={<>Let's build something <span className="text-gradient">great</span></>}>
             <Reveal>
                 <p className="max-w-xl text-lg text-neutral-600 dark:text-neutral-400">
-                    Open to remote full-time roles and interesting product teams. The fastest way to reach me is Telegram or email.
+                    Open to remote full-time, part-time, and contract opportunities. The fastest way to reach me is Telegram or email.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3">

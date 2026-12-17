@@ -16,7 +16,7 @@ export const profile = {
     lastName: 'Tseleva',
     role: 'Frontend Developer',
     email: 'nika.tseleva@gmail.com',
-    intro: '4+ years of experience in React, TypeScript and JavaScript. I focus on performance, offline-first features and well-tested UI, delivering features end-to-end from Figma designs to production in remote Agile/Scrum teams.',
+    intro: ' 4+ years of experience in React, TypeScript, and JavaScript. Skilled in performance optimization (code splitting, lazy loading, memoization), reusable component architecture, legacy code refactoring, and responsive, cross-browser UI development. Experienced in offline-first solutions using IndexedDB and LocalStorage, testing with Jest and React Testing Library, and delivering features end-to-end from Figma to production. Comfortable working independently in remote Agile/Scrum teams.',
 } as const;
 
 export interface Social {
@@ -73,10 +73,12 @@ export const experience: Job[] = [
         ],
         highlights: [
             'Developed responsive UI features based on Figma designs, maintaining consistency and usability across the application.',
-            'Improved application performance by approximately 20% through code splitting, lazy loading, memoization, and other optimization techniques.',
-            'Implemented IndexedDB for local data storage, enabling offline-first functionality.',
-            'Maintained and extended a browser extension, ensuring seamless integration with core product features.',
-            'Reviewed code, fixed bugs, refactored components, and improved APIs while independently delivering features within a remote Agile/Scrum team.',
+            'Improved application performance by 20% through code splitting, lazy loading, memoization, and other optimization techniques.',
+            'Implemented IndexedDB for local data storage, enabling offline-first functionality and improving data management efficiency.',
+            'Maintained and extended a browser extension, implementing new features and ensuring seamless integration with core product tools.',
+            'Refactored legacy code, improved component architecture and reusability, fixed bugs, and enhanced existing functionality.',
+            'Conducted code reviews, resolved technical issues, and improved existing APIs to maintain code quality and simplify maintenance.',
+            'Independently managed tasks within a remote Agile/Scrum team, taking features from design analysis through implementation to production deployment.',
         ],
         stack: ['JavaScript', 'React', 'Redux', 'React Router', 'Vite', 'Gulp', 'IndexedDB', 'HTML', 'CSS', 'Adaptive layout'],
     },
